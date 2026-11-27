@@ -46,8 +46,8 @@
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=TA619&repo=Daily-Stock-Data-Obfuscating-Pipeline&theme=tokyonight&hide_border=true" alt="Daily-Stock-Data-Obfuscating-Pipeline" />
 </a>
 <br/>
-<a href="https://github.com/TA619/PoPL-Assignment">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=TA619&repo=PoPL-Assignment&theme=tokyonight&hide_border=true" alt="PoPL-Assignment" />
+<a href="https://github.com/TA619/Library-Management-System">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=TA619&repo=Library-Management-System&theme=tokyonight&hide_border=true" alt="Library-Management-System" />
 </a>
 <a href="https://github.com/TA619/Ecommerce-website">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=TA619&repo=Ecommerce-website&theme=tokyonight&hide_border=true" alt="Ecommerce-website" />
