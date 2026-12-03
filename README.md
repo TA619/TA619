@@ -40,17 +40,17 @@
 <div align="center">
 
 <a href="https://github.com/TA619/Order-Book">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=TA619&repo=Order-Book&theme=tokyonight&hide_border=true" alt="Order-Book" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=TA619&repo=Order-Book&theme=tokyonight&hide_border=true" alt="Order-Book" />
 </a>
 <a href="https://github.com/TA619/Daily-Stock-Data-Obfuscating-Pipeline">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=TA619&repo=Daily-Stock-Data-Obfuscating-Pipeline&theme=tokyonight&hide_border=true" alt="Daily-Stock-Data-Obfuscating-Pipeline" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=TA619&repo=Daily-Stock-Data-Obfuscating-Pipeline&theme=tokyonight&hide_border=true" alt="Daily-Stock-Data-Obfuscating-Pipeline" />
 </a>
 <br/>
 <a href="https://github.com/TA619/Library-Management-System">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=TA619&repo=Library-Management-System&theme=tokyonight&hide_border=true" alt="Library-Management-System" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=TA619&repo=Library-Management-System&theme=tokyonight&hide_border=true" alt="Library-Management-System" />
 </a>
 <a href="https://github.com/TA619/Ecommerce-website">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=TA619&repo=Ecommerce-website&theme=tokyonight&hide_border=true" alt="Ecommerce-website" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=TA619&repo=Ecommerce-website&theme=tokyonight&hide_border=true" alt="Ecommerce-website" />
 </a>
 
 </div>
@@ -61,8 +61,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=TA619&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TA619&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages" />
+<img src="https://github-stats-extended.vercel.app/api?username=TA619&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Stats" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=TA619&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages" />
 
 </div>
 
