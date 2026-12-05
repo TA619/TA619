@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:7F00FF,50:3A47D5,100:00D2FF&text=Hey%2C%20I%27m%20TA619&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Building%20systems%2C%20pipelines%20%26%20software&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:7F00FF,50:3A47D5,100:00D2FF&text=Hey%2C%20I%27m%20TA619&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Building%20systems%2C%20pipelines%20%26amp%3B%20software&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Header banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=00D2FF&center=true&vCenter=true&width=650&height=45&lines=C%2B%2B+%7C+Python+%7C+JavaScript+%7C+Racket;Order+Books%2C+Data+Pipelines+%26+Web+Apps;Always+Learning.+Always+Building." alt="Typing SVG" />
 
