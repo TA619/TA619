@@ -23,7 +23,7 @@ jobs:
           card: pin
           options: username=${{ github.repository_owner }}&repo=Order-Book&theme=tokyonight&hide_border=true
           path: dist/pin-order-book.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
       - name: Generate Daily-Stock-Data-Obfuscating-Pipeline pin card
@@ -32,16 +32,16 @@ jobs:
           card: pin
           options: username=${{ github.repository_owner }}&repo=Daily-Stock-Data-Obfuscating-Pipeline&theme=tokyonight&hide_border=true
           path: dist/pin-daily-stock.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
-      - name: Generate Library-Management-System pin card
+      - name: Generate F1-simulation- pin card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=${{ github.repository_owner }}&repo=Library-Management-System&theme=tokyonight&hide_border=true
-          path: dist/pin-library.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          options: username=${{ github.repository_owner }}&repo=F1-simulation-&theme=tokyonight&hide_border=true
+          path: dist/pin-f1-simulation.svg
+          token: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
       - name: Generate Ecommerce-website pin card
@@ -50,16 +50,16 @@ jobs:
           card: pin
           options: username=${{ github.repository_owner }}&repo=Ecommerce-website&theme=tokyonight&hide_border=true
           path: dist/pin-ecommerce.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
       - name: Generate GitHub Stats card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true
+          options: username=${{ github.repository_owner }}&show_icons=true&count_private=true&theme=tokyonight&hide_border=true
           path: dist/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
       - name: Generate Top Languages card
@@ -68,7 +68,7 @@ jobs:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&hide_border=true
           path: dist/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
       - name: Push to stats-output branch

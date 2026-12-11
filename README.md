@@ -46,8 +46,8 @@
   <img src="https://raw.githubusercontent.com/TA619/TA619/stats-output/pin-daily-stock.svg" alt="Daily-Stock-Data-Obfuscating-Pipeline" />
 </a>
 <br/>
-<a href="https://github.com/TA619/Library-Management-System">
-  <img src="https://raw.githubusercontent.com/TA619/TA619/stats-output/pin-library.svg" alt="Library-Management-System" />
+<a href="https://github.com/TA619/F1-simulation-">
+  <img src="https://raw.githubusercontent.com/TA619/TA619/stats-output/pin-f1-simulation.svg" alt="F1-simulation-" />
 </a>
 <a href="https://github.com/TA619/Ecommerce-website">
   <img src="https://raw.githubusercontent.com/TA619/TA619/stats-output/pin-ecommerce.svg" alt="Ecommerce-website" />
